@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1">
-<title>InstaDoodle — AI Whiteboard Video Maker & Explainer Tool</title>
-<meta name="description" content="Create professional whiteboard explainer videos in minutes with InstaDoodle's AI engine. 1,000+ doodle assets, cloud editor, demo video, pricing & 60-day guarantee.">
+<title>InstaDoodle — Create AI Whiteboard Explainer Videos</title>
+<meta name="description" content="Turn any idea into a professional whiteboard video with InstaDoodle AI. Access 1,000+ doodle assets, cloud editor, and a 60-day guarantee.">
 <link rel="canonical" href="https://instadoodleusa.com/">
 
 <!-- Favicon Code Starts Here -->
@@ -375,6 +375,24 @@
   }
   .video-frame iframe{position:absolute; top:0; left:0; width:100%; height:100%; border:0;}
 
+  /* CTA icon + trust badges */
+  .btn-icon{font-size:1.05em; line-height:1;}
+  .trust-badges{display:flex; gap:16px; flex-wrap:wrap; align-items:center; margin-top:2px; font-size:0.82rem; color:var(--ink-soft); font-weight:600;}
+  .trust-badges span{display:inline-flex; align-items:center; gap:6px;}
+
+  /* STICKY MOBILE BUY BAR */
+  .sticky-buy-bar{
+    display:none;
+    position:fixed; left:0; right:0; bottom:0; z-index:60;
+    background:#fff; border-top:2.5px solid var(--ink);
+    padding:10px 16px; padding-bottom:calc(10px + env(safe-area-inset-bottom, 0px));
+    align-items:center; justify-content:space-between; gap:12px;
+    box-shadow:0 -4px 14px rgba(0,0,0,0.08);
+  }
+  .sticky-buy-bar .info{font-size:0.76rem; color:var(--ink-soft); line-height:1.25;}
+  .sticky-buy-bar .info b{display:block; color:var(--ink); font-size:0.9rem;}
+  .sticky-buy-bar .btn{padding:11px 18px; font-size:0.86rem; white-space:nowrap;}
+
   @media (max-width: 880px){
     .price-grid{grid-template-columns:1fr;}
     .price-card.popular{transform:none;}
@@ -393,6 +411,8 @@
     .fit-grid{grid-template-columns:1fr;}
     .tip-list{grid-template-columns:1fr;}
     .rating-banner{flex-direction:column; align-items:flex-start;}
+    .sticky-buy-bar{display:flex;}
+    body{padding-bottom:66px;}
   }
   @media (max-width: 560px){
     .section{padding:52px 0;}
@@ -418,7 +438,7 @@
       <a href="#reviews">Reviews</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-primary btn-nav" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener">Get InstaDoodle</a>
+    <a class="btn btn-primary btn-nav" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">🛒</span> Buy Now</a>
     <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('mnav').classList.toggle('open')"><span></span></button>
   </div>
   <nav id="mnav" class="mobile-nav" style="display:none; flex-direction:column; padding:0 24px 16px; gap:12px;">
@@ -441,8 +461,13 @@
         <h1>Create <em>studio-grade</em> whiteboard explainer videos — without touching a single frame.</h1>
         <p class="lead">InstaDoodle turns a script or prompt into a polished, animated whiteboard video in minutes — no editing skills, no freelancers, no desktop software. Just type your idea and let DoodleAI™ do the drawing.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener">Create My First Video</a>
+          <a class="btn btn-primary" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now — Instant Access</a>
           <a class="btn btn-secondary" href="#demo">Watch It In Action ↓</a>
+        </div>
+        <div class="trust-badges">
+          <span>🔒 Secure Checkout</span>
+          <span>✅ 60-Day Money-Back Guarantee</span>
+          <span>⚡ Instant Access After Purchase</span>
         </div>
         <div class="stat-strip">
           <div class="stat"><b>3.8/5</b><span>Trustpilot Rating</span></div>
@@ -629,7 +654,7 @@
             <li>1,000+ doodle elements, 14+ templates</li>
             <li>6 animation types, 6 AI styles</li>
           </ul>
-          <a class="btn btn-secondary" style="justify-content:center;" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener">Get Standard</a>
+          <a class="btn btn-secondary" style="justify-content:center;" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">🛒</span> Buy Standard</a>
         </div>
         <div class="price-card popular">
           <span class="price-popular-tag">Most popular</span>
@@ -646,7 +671,7 @@
             <li>Commercial license + VIP support</li>
             <li>Bonus: BG music pack, sales-letter script</li>
           </ul>
-          <a class="btn btn-primary" style="justify-content:center;" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener">Get Pro</a>
+          <a class="btn btn-primary" style="justify-content:center;" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Pro</a>
         </div>
         <div class="price-card">
           <h3>Agency</h3>
@@ -660,7 +685,7 @@
             <li>6 human-sounding AI voices, 30+ languages</li>
             <li>Unlimited AI credits (images, voice, projects)</li>
           </ul>
-          <a class="btn btn-secondary" style="justify-content:center;" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener">Get Agency</a>
+          <a class="btn btn-secondary" style="justify-content:center;" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">🛒</span> Buy Agency</a>
         </div>
       </div>
       <p class="price-note">These are InstaDoodle's standard listed monthly plans. At checkout you may occasionally see a different offer — a coupon, a one-time-payment option, or an add-on — depending on the promotion running at that moment. That's between you and InstaDoodle's checkout page; just review the order summary before confirming.</p>
@@ -840,7 +865,11 @@
         <h2>Start creating with InstaDoodle today</h2>
         <p>Join thousands of marketers, teachers, and creators who've already ditched freelancers and stock footage. Backed by a 60-day money-back guarantee — nothing to lose.</p>
         <div class="cta-row" style="justify-content:center;">
-          <a class="btn btn-primary" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener">Get InstaDoodle Now</a>
+          <a class="btn btn-primary" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now — Get Instant Access</a>
+        </div>
+        <div class="trust-badges" style="justify-content:center; margin-top:16px; color:#d7d7d2;">
+          <span>🔒 Secure Checkout</span>
+          <span>✅ 60-Day Money-Back Guarantee</span>
         </div>
       </div>
     </div>
@@ -856,6 +885,11 @@
     <p style="margin:0;">© 2026 InstaDoodle Review. All product names and trademarks belong to their respective owners.</p>
   </div>
 </footer>
+
+<div class="sticky-buy-bar">
+  <div class="info"><b>InstaDoodle</b>60-Day Guarantee</div>
+  <a class="btn btn-primary" href="https://a37529o3r9qn-d18oo0zrby3t8.hop.clickbank.net" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now</a>
+</div>
 
 <script>
   // simple mobile menu toggle
