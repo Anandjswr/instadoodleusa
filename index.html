@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1">
 <title>InstaDoodle — AI Whiteboard Video Maker & Explainer Video Generator</title>
 <meta name="description" content="Turn any script into a whiteboard animation video in minutes with InstaDoodle's AI. See features, pricing, demo video and the 60-day guarantee.">
-<meta name="keywords" content="AI whiteboard video maker, AI explainer video generator, text to whiteboard video AI, script to doodle video creator, automated whiteboard video maker, best AI tool for explainer videos, InstaDoodle review, InstaDoodle pricing">
+<meta name="keywords" content="AI whiteboard video maker, AI explainer video generator, text to whiteboard video AI, script to doodle video creator, automated whiteboard video maker, best AI tool for explainer videos, InstaDoodle review, InstaDoodle pricing, InstaDoodle USA">
+<meta name="geo.region" content="US">
+<meta name="geo.placename" content="United States">
+<meta name="language" content="English">
 <link rel="canonical" href="https://instadoodleusa.com/">
 
 <!-- Favicon Code Starts Here -->
@@ -222,12 +225,20 @@
     padding:12px 22px; border-radius:10px; text-decoration:none;
     border:2.5px solid var(--ink);
     box-shadow: var(--shadow);
-    transition:transform .12s ease, box-shadow .12s ease;
+    transition:transform .15s ease, box-shadow .15s ease, filter .15s ease;
     white-space:nowrap;
   }
-  .btn:hover{ transform:translate(-2px,-2px); box-shadow:6px 6px 0 rgba(30,32,34,0.12);}
-  .btn:active{ transform:translate(0,0); box-shadow:2px 2px 0 rgba(30,32,34,0.12);}
-  .btn-primary{ background:var(--marker-red); color:#fff; }
+  .btn:hover{ transform:translate(-2px,-3px) scale(1.02); box-shadow:7px 8px 0 rgba(30,32,34,0.16); filter:brightness(1.04);}
+  .btn:active{ transform:translate(0,0) scale(0.98); box-shadow:2px 2px 0 rgba(30,32,34,0.12);}
+  .btn-primary{ background:var(--marker-red); color:#fff; animation:btnPulse 2.8s ease-in-out infinite; }
+  .btn-primary:hover{ animation-play-state:paused; }
+  @keyframes btnPulse{
+    0%, 100% { box-shadow: var(--shadow); }
+    50% { box-shadow: 0 0 0 6px rgba(228,87,46,0.18), var(--shadow); }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .btn-primary{ animation:none; }
+  }
   .btn-secondary{ background:#fff; color:var(--ink); }
   .btn-nav{padding:9px 16px; font-size:0.88rem;}
   .menu-toggle{display:none; background:none; border:2px solid var(--ink); border-radius:8px; width:40px; height:36px; align-items:center; justify-content:center; cursor:pointer;}
@@ -362,9 +373,10 @@
   .final-cta p{color:#d7d7d2; margin-left:auto; margin-right:auto;}
 
   /* FOOTER */
-  footer{border-top:2px solid var(--ink); padding:40px 0; font-size:0.82rem; color:var(--ink-soft);}
+  footer{background:#1E2022; border-top:2px solid var(--ink); padding:40px 0; font-size:0.82rem; color:#c7c8ca;}
+  footer strong{color:#fff;}
   footer .wrap{display:flex; flex-direction:column; gap:14px;}
-  footer a{color:var(--marker-blue-deep); text-decoration:underline;}
+  footer a{color:#8fb8ff; text-decoration:underline;}
 
   /* PRICING */
   .price-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; align-items:stretch;}
@@ -440,6 +452,31 @@
     .stat-strip{flex-wrap:wrap;}
     .stat{flex:1 1 45%; border-bottom:2px solid var(--ink);}
   }
+
+  /* BEFORE / AFTER */
+  .ba-list{display:flex; flex-direction:column; gap:18px; margin-bottom:32px;}
+  .ba-row{display:grid; grid-template-columns:1fr auto 1fr; gap:16px; align-items:stretch;}
+  .ba-side{border:2px solid var(--ink); border-radius:var(--radius); padding:20px 22px;}
+  .ba-without{background:#FFF1EC;}
+  .ba-with{background:#EFF8F1; box-shadow:var(--shadow);}
+  .ba-tag{display:inline-block; font-size:0.76rem; font-weight:700; margin-bottom:8px;}
+  .ba-without .ba-tag{color:var(--marker-red);}
+  .ba-with .ba-tag{color:var(--marker-green);}
+  .ba-side h3{margin-bottom:6px;}
+  .ba-side p{font-size:0.93rem; margin-bottom:0; color:var(--ink);}
+  .ba-arrow{align-self:center; font-family:'Caveat',cursive; font-size:2.2rem; color:var(--marker-blue-deep);}
+  /* GUARANTEE */
+  .guarantee-box{display:flex; gap:32px; align-items:center; background:#fff; border:2.5px solid var(--ink); border-radius:18px; padding:32px; box-shadow:var(--shadow);}
+  .guarantee-seal{flex:0 0 auto; width:110px; height:110px; border-radius:50%; border:3px dashed var(--marker-green); color:var(--marker-green); display:flex; flex-direction:column; align-items:center; justify-content:center; font-family:'Caveat',cursive; font-size:3rem; line-height:0.9; font-weight:700;}
+  .guarantee-seal span{font-family:'Inter',sans-serif; font-size:0.75rem; letter-spacing:1px; font-weight:800;}
+  /* DISCLOSURE CARDS */
+  .disclosure-card{background:var(--paper); border:2px solid var(--ink); border-radius:var(--radius); padding:24px;}
+  .disclosure-card p{font-size:0.92rem;}
+  @media (max-width: 880px){
+    .ba-row{grid-template-columns:1fr;}
+    .ba-arrow{transform:rotate(90deg); justify-self:center;}
+    .guarantee-box{flex-direction:column; align-items:flex-start; padding:24px;}
+  }
 </style>
 </head>
 <body>
@@ -448,23 +485,21 @@
   <div class="nav-inner">
     <a href="#top" class="brand"><span class="brand-mark"></span><span class="brand-text">InstaDoodle</span></a>
     <nav class="links">
-      <a href="#overview">Overview</a>
-      <a href="#demo">Demo</a>
-      <a href="#features">Features</a>
+      <a href="#overview">About</a>
+      <a href="#changes">What Changes</a>
+      <a href="#how">How It Works</a>
       <a href="#pricing">Pricing</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#faq">FAQ</a>
+      <a href="#faq">FAQs</a>
     </nav>
-    <a class="btn btn-primary btn-nav" href="https://hop.clickbank.net/?vendor=instadoodl&amp;affiliate=anandjswr" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">🛒</span> Buy Now</a>
+    <a class="btn btn-primary btn-nav" href="https://cutt.ly/QyneOJ3G" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">🛒</span> Buy Now</a>
     <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('mnav').classList.toggle('open')"><span></span></button>
   </div>
   <nav id="mnav" class="mobile-nav" style="display:none; flex-direction:column; padding:0 24px 16px; gap:12px;">
-    <a href="#overview">Overview</a>
-    <a href="#demo">Demo</a>
-    <a href="#features">Features</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#faq">FAQ</a>
+    <a href="#overview">About</a>
+      <a href="#changes">What Changes</a>
+      <a href="#how">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQs</a>
   </nav>
 </header>
 
@@ -476,9 +511,9 @@
       <div>
         <span class="badge">🖍 AI Whiteboard Video Creator — 2026</span>
         <h1><em>AI Whiteboard Video Maker</em> — Turn Any Script Into a Doodle Explainer Video</h1>
-        <p class="lead">InstaDoodle is an AI explainer video generator that turns a script or prompt into a polished whiteboard animation in minutes — no editing skills, no freelancers, no desktop software. Just type your idea and let DoodleAI™ do the drawing.</p>
+        <p class="lead">InstaDoodle is an AI explainer video generator that turns a script or prompt into a polished whiteboard animation in minutes — no editing skills, no freelancers, no desktop software. Just type your idea and let DoodleAI™ do the drawing, then customize the result until it looks the way you want it to.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="https://hop.clickbank.net/?vendor=instadoodl&amp;affiliate=anandjswr" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now — Instant Access</a>
+          <a class="btn btn-primary" href="https://cutt.ly/QyneOJ3G" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now — Instant Access</a>
           <a class="btn btn-secondary" href="#demo">Watch It In Action ↓</a>
         </div>
         <div class="trust-badges">
@@ -486,10 +521,9 @@
           <span>✅ 60-Day Money-Back Guarantee</span>
           <span>⚡ Instant Access After Purchase</span>
         </div>
-        <p style="font-size:0.8rem; margin:10px 0 0; color:var(--ink-soft);">Independent affiliate site — not the official InstaDoodle website. Buying takes you to InstaDoodle's secure checkout.</p>
         <div class="stat-strip">
           <div class="stat"><b>3.8/5</b><span>Trustpilot Rating</span></div>
-          <div class="stat"><b>202</b><span>Verified Reviews</span></div>
+          <div class="stat"><b>202</b><span>Trustpilot Reviews</span></div>
           <div class="stat"><b>1,000+</b><span>Doodle Assets</span></div>
           <div class="stat"><b>60-Day</b><span>Money-Back Guarantee</span></div>
         </div>
@@ -522,7 +556,8 @@
         <span class="kicker">Why creators are switching</span>
         <h2>An AI Video Maker Built for Whiteboard Animation, Not Generic Clips</h2>
         <p>Instead of drawing every scene from scratch in professional editing software, this text-to-whiteboard-video AI gives you pre-built doodle elements, characters, backgrounds, and templates — plus DoodleAI™, an engine that turns a script or prompt into a rough visual structure you then customize.</p>
-        <p>The platform currently advertises an AI-powered DoodleAI engine, text-to-video functionality, 1,000+ doodle assets, starter templates, image-to-doodle conversion, cloud rendering, and voiceover support in multiple languages.</p>
+        <p>The platform currently advertises an AI-powered DoodleAI engine, text-to-video functionality, 1,000+ doodle assets, starter templates, image-to-doodle conversion, cloud rendering, and voiceover support in multiple languages. For US-based marketers, teachers, and small business owners, this generally means one thing in practice: a video that would normally take a weekend to storyboard, animate, and export can instead be roughed out in a single sitting.</p>
+        <p>InstaDoodle sits in a specific corner of the video software market. It isn't trying to be a general-purpose editor like Premiere or CapCut, and it isn't a full 3D animation suite. It is narrowly focused on one visual style — the whiteboard "hand drawing" look — and it leans on AI to remove the two slowest parts of making that style of video: sourcing individual doodle assets and manually timing when each one appears on screen. Whether that trade-off makes sense for you depends entirely on whether whiteboard-style video is the format you actually need, which is exactly what the rest of this page is designed to help you figure out.</p>
       </div>
       <div>
         <span class="kicker">Built for</span>
@@ -537,12 +572,49 @@
           <span>Online courses</span>
           <span>Business explainers</span>
         </div>
+        <p style="margin-top:16px;">If your content already leans toward talking-head vlogs, cinematic B-roll, or heavily produced brand films, a whiteboard-style tool like this will feel like the wrong instrument for the job — and that's a fair reason to look elsewhere before you buy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT CHANGES -->
+  <section class="section" id="changes" style="background:#fff; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Before &amp; after</span>
+        <h2>What changes with InstaDoodle</h2>
+        <p>Four everyday video problems, and how a whiteboard animation tool handles them differently.</p>
+      </div>
+      <div class="ba-list">
+        <div class="ba-row">
+          <div class="ba-side ba-without"><span class="ba-tag">✕ Without InstaDoodle</span><h3>Waiting on an animator</h3><p>Hiring a freelancer for every explainer means writing a brief, waiting days or weeks for a first draft, sending revision notes back and forth, and paying per video — which adds up fast if you publish content on any kind of regular schedule.</p></div>
+          <div class="ba-arrow">→</div>
+          <div class="ba-side ba-with"><span class="ba-tag">✔ With InstaDoodle</span><h3>Type it, generate it</h3><p>Enter a script or prompt, let DoodleAI™ build the initial scenes, and make the video yourself whenever you need one — this afternoon, at midnight, or the morning of a launch — without scheduling around anyone else's availability.</p></div>
+        </div>
+        <div class="ba-row">
+          <div class="ba-side ba-without"><span class="ba-tag">✕ Without InstaDoodle</span><h3>Complicated editing software</h3><p>Professional animation and motion-graphics tools come with a steep learning curve, dozens of panels, and keyboard shortcuts you may never fully learn — which is exactly why most people never finish learning them.</p></div>
+          <div class="ba-arrow">→</div>
+          <div class="ba-side ba-with"><span class="ba-tag">✔ With InstaDoodle</span><h3>A drag-and-drop editor</h3><p>Pick from 1,000+ doodle elements and 14 templates, then adjust scenes in a visual, scene-based editor that runs in your browser. Trustpilot reviewers repeatedly point to this simplicity as the main reason they stuck with the tool past their first video.</p></div>
+        </div>
+        <div class="ba-row">
+          <div class="ba-side ba-without"><span class="ba-tag">✕ Without InstaDoodle</span><h3>Static slides</h3><p>Talking over a fixed PowerPoint or Google Slides deck makes abstract ideas harder to follow, and it's easy for a viewer's attention to drift once the slide stops changing.</p></div>
+          <div class="ba-arrow">→</div>
+          <div class="ba-side ba-with"><span class="ba-tag">✔ With InstaDoodle</span><h3>Ideas drawn step by step</h3><p>Whiteboard animation shows a concept building up on screen stroke by stroke, with voiceover and background music layered in — a format that has been used in classrooms and marketing for years precisely because it holds attention differently than a static slide.</p></div>
+        </div>
+        <div class="ba-row">
+          <div class="ba-side ba-without"><span class="ba-tag">✕ Without InstaDoodle</span><h3>Another monthly subscription</h3><p>Many video tools bill every month whether or not you actually made a video that month, and canceling often means losing access to projects you already built.</p></div>
+          <div class="ba-arrow">→</div>
+          <div class="ba-side ba-with"><span class="ba-tag">✔ With InstaDoodle</span><h3>One-time payment</h3><p>The plans shown below on this page are one-time payments with no recurring monthly fee. As with any tool, how good the finished video looks still depends on your script, your pacing, and the time you put into editing it.</p></div>
+        </div>
+      </div>
+      <div class="cta-row" style="justify-content:center; margin-bottom:0;">
+        <a class="btn btn-primary" href="https://cutt.ly/QyneOJ3G" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now — Get Instant Access</a>
       </div>
     </div>
   </section>
 
   <!-- HOW IT WORKS -->
-  <section class="section" style="background:#fff; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink);">
+  <section class="section" id="how" style="background:#fff; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink);">
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">The workflow</span>
@@ -553,17 +625,17 @@
         <div class="step-card">
           <span class="step-num">1</span>
           <h3>Enter your idea</h3>
-          <p>Start with a topic, script, or prompt — like a short pitch for a productivity app. The AI-assisted workflow helps arrange relevant doodle-style visuals instead of you searching for every asset manually.</p>
+          <p>Start with a topic, script, or prompt — like a short pitch for a productivity app or a two-minute lesson on a concept your students keep asking about. The AI-assisted workflow helps arrange relevant doodle-style visuals instead of you scrolling through a stock library searching for every individual asset manually.</p>
         </div>
         <div class="step-card">
           <span class="step-num">2</span>
           <h3>Build and customize</h3>
-          <p>Adjust characters, doodle elements, backgrounds, text, hand styles, timing, voiceovers, and music using a drag-and-drop editor built for people who don't want to learn professional editing software.</p>
+          <p>Adjust characters, doodle elements, backgrounds, text, hand styles, timing, voiceovers, and music using a drag-and-drop editor built for people who don't want to learn professional editing software. This is also the stage where you review what the AI generated — swapping out any element that doesn't quite match what you had in mind, which most users end up doing at least a little.</p>
         </div>
         <div class="step-card">
           <span class="step-num">3</span>
           <h3>Render and export</h3>
-          <p>Rendering happens in the cloud, so your own hardware doesn't have to do the heavy lifting. Create, edit, and export without installing desktop software.</p>
+          <p>Rendering happens in the cloud, so your own laptop or desktop doesn't have to do the heavy lifting. Create, edit, and export without installing desktop software — the finished file is ready to download or share directly from your browser once processing completes.</p>
         </div>
       </div>
     </div>
@@ -637,14 +709,16 @@
       <div class="section-head">
         <span class="kicker">Best fit</span>
         <h2>Who InstaDoodle is actually built for</h2>
+        <p>The tool works best for people who need whiteboard-style video regularly, not just once. Here's how each group tends to use it, based on the platform's own positioning and patterns in customer feedback.</p>
       </div>
       <div class="who-grid">
-        <div class="who-card"><b>Content creators</b><span>Faster alternative to stock footage for explainer-style channels.</span></div>
-        <div class="who-card"><b>Educators</b><span>Turn lessons into dynamic visuals instead of static slides.</span></div>
-        <div class="who-card"><b>Marketers</b><span>Short animated answers to "how does this work?"</span></div>
-        <div class="who-card"><b>Small businesses</b><span>A DIY middle ground between nothing and hiring an agency.</span></div>
-        <div class="who-card"><b>Freelancers</b><span>Can offer explainer videos as a client service — check licensing terms first.</span></div>
+        <div class="who-card"><b>Content creators</b><span>A faster alternative to sourcing stock footage for explainer-style YouTube or social channels, especially when you're publishing on a weekly schedule and can't wait on outside editors.</span></div>
+        <div class="who-card"><b>Educators</b><span>Turns a written lesson plan into a dynamic visual walkthrough instead of a static slide deck, which several reviewers specifically credited for making dry topics easier for students to follow.</span></div>
+        <div class="who-card"><b>Marketers</b><span>Good for short animated answers to "how does this work?" — product explainers, onboarding clips, and social ads that need to make one point clearly in under two minutes.</span></div>
+        <div class="who-card"><b>Small businesses</b><span>A DIY middle ground between doing nothing and hiring an agency for every video — useful if you need an explainer now and can't justify a full production budget for it.</span></div>
+        <div class="who-card"><b>Freelancers</b><span>Can be offered as a client service for explainer or training videos, though you should check InstaDoodle's current commercial-use and licensing terms before reselling output to clients.</span></div>
       </div>
+      <p style="margin-top:20px; max-width:70ch;">On the other end, this is probably not the right tool if your work depends on realistic character animation, 3D rendering, or a highly custom art style — InstaDoodle is built specifically for the whiteboard-doodle aesthetic, and it isn't trying to be a general animation studio replacement.</p>
     </div>
   </section>
 
@@ -654,7 +728,7 @@
       <div class="section-head">
         <span class="kicker">How it's priced</span>
         <h2>InstaDoodle pricing &amp; cost</h2>
-        <p>A single one-time payment — no monthly fees, no subscription. Covered by a 60-day, no-questions-asked money-back guarantee.</p>
+        <p>A single one-time payment — no monthly fees, no subscription. Covered by a 60-day, no-questions-asked money-back guarantee. If you've seen a different, recurring monthly price mentioned elsewhere — including in some older customer reviews — that reflects a different offer or a different point in time; the one-time pricing below is what's currently available through the link on this page, and the checkout page always has the final, up-to-date total.</p>
       </div>
       <div class="price-grid" style="grid-template-columns:repeat(2,1fr); max-width:760px; margin:0 auto;">
         <div class="price-card">
@@ -680,7 +754,7 @@
             <li>1080p HD videos</li>
             <li>Free updates and support</li>
           </ul>
-          <a class="btn btn-secondary" style="justify-content:center;" href="https://hop.clickbank.net/?vendor=instadoodl&amp;affiliate=anandjswr" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">🛒</span> Buy Now — $37</a>
+          <a class="btn btn-secondary" style="justify-content:center;" href="https://cutt.ly/QyneOJ3G" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">🛒</span> Buy Now — $37</a>
         </div>
         <div class="price-card popular">
           <span class="price-popular-tag">Most popular</span>
@@ -707,7 +781,7 @@
             <li>1080p HD videos</li>
             <li>Free updates and support</li>
           </ul>
-          <a class="btn btn-primary" style="justify-content:center;" href="https://hop.clickbank.net/?vendor=instadoodl&amp;affiliate=anandjswr" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now — $67</a>
+          <a class="btn btn-primary" style="justify-content:center;" href="https://cutt.ly/QyneOJ3G" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now — $67</a>
         </div>
       </div>
       <p class="price-note">At checkout, an optional AI Voice Addon is offered — normally $47, shown at a special price of $27 — entirely optional, not required to use InstaDoodle. Offers can change, so always confirm the final total on the order page before completing your purchase.</p>
@@ -720,6 +794,7 @@
       <div class="section-head">
         <span class="kicker">The honest tally</span>
         <h2>InstaDoodle pros and cons</h2>
+        <p>A short, balanced summary before you scroll further — pulled from the platform's own feature set and the patterns in customer feedback above, not from marketing copy.</p>
       </div>
       <div class="pc-grid">
         <div class="pc-card pros">
@@ -753,7 +828,7 @@
       <div class="section-head">
         <span class="kicker">What customers say</span>
         <h2>Independent Trustpilot feedback</h2>
-        <p>Rather than relying only on marketing claims, here's what the review data actually shows.</p>
+        <p>Rather than relying only on marketing claims, here's what the review data actually shows — the good, the frustrating, and the parts that seem to depend on the individual buyer's expectations going in.</p>
       </div>
 
       <div class="rating-banner">
@@ -771,72 +846,74 @@
         </div>
       </div>
 
-      <div class="quote-grid">
+      <p>A 3.8 out of 5 is best read as "mostly positive, with real complaints worth knowing about" rather than either extreme. Roughly 7 in 10 reviewers land in the 4- or 5-star range, but the 1-star share is large enough that it isn't just a handful of outliers — it's a consistent minority with specific, repeated frustrations. Reading through a large sample of the reviews, a few clear patterns show up on both sides.</p>
+
+      <h3 style="margin-top:32px;">What happy customers tend to say</h3>
+      <p>The single most repeated theme in positive reviews is simplicity — reviewers describe going from "never made a whiteboard video before" to a finished draft in one sitting, without watching hours of tutorials first. Several specifically call out the drag-and-drop editor and the pre-built element library as the reason they stuck with it past their first attempt, rather than the AI generation itself. Customer support also comes up frequently and favorably: multiple reviewers mention getting a reply within a day or two and describe the support team as clear about next steps, which is not something every software company in this price range manages consistently.</p>
+      <p>Value is the third recurring positive, but it comes with an important nuance worth flagging honestly: several reviewers frame the value in terms of not being locked into "yet another monthly subscription," which lines up with the one-time-payment offer available through the link on this page. If you've come across other pages or InstaDoodle's own site showing a recurring monthly price instead, that's likely a different plan or a different point in time — pricing and packaging on software products like this do change, so treat the checkout page as the final word, not any single review or any single page (including this one).</p>
+
+      <h3 style="margin-top:32px;">What critical reviews tend to say</h3>
+      <p>The most common complaint by far is AI image and character accuracy — reviewers say that what DoodleAI generates from a prompt doesn't always match what they pictured, and that getting a clean result sometimes takes several attempts or manual fixing afterward. This tracks with how the company itself frames the feature: as a starting point to edit, not a one-click final output. A second cluster of complaints centers on upsells and add-ons appearing during or after checkout — reviewers who expected one flat price were caught off guard by optional extras being offered, even when those extras were skippable. A third, smaller but specific complaint comes from reviewers working in niche fields, most notably medical and technical content creators, who found the built-in element library thin for anatomy diagrams, specialized terminology, and industry-specific visuals — general business and education use cases are far better served than specialist ones. A few reviewers also mention that longer or more complex projects were harder to manage inside the editor and occasionally needed to be split into multiple shorter projects.</p>
+
+      <h3 style="margin-top:32px;">Our take on the pattern</h3>
+      <p>None of the negative feedback describes the product as broken or nonfunctional — it describes a tool that does what it says for straightforward, general-purpose whiteboard videos, and is less well-suited to highly specialized content or anyone expecting a flawless one-click result. That's a normal trade-off for AI-assisted creative software in 2026, not a red flag unique to this product. If your use case is a standard explainer, lesson, or marketing clip, the reviews suggest you're in the group most likely to be satisfied. If you need pixel-accurate medical illustration or zero manual cleanup, temper your expectations accordingly before you buy.</p>
+
+      <div class="quote-grid" style="margin-top:28px;">
         <div class="quote-card">
           <span class="quote-tag pos">Positive</span>
-          <p>"Good value, and I liked not being tied to another monthly subscription — even though more sophisticated alternatives exist out there." <br><em style="color:var(--ink-soft); font-size:0.85rem;">— 4-star reviewer</em></p>
+          <p>Described the platform as good value and liked not being tied to another monthly subscription, while acknowledging more advanced (and pricier) alternatives exist. <br><em style="color:var(--ink-soft); font-size:0.85rem;">— paraphrased from a 4-star Trustpilot review</em></p>
         </div>
         <div class="quote-card">
           <span class="quote-tag pos">Positive</span>
-          <p>"Support was quick to respond and explained the next steps clearly." <br><em style="color:var(--ink-soft); font-size:0.85rem;">— September 2026 reviewer</em></p>
+          <p>Said support responded quickly and clearly explained the next steps after a setup question. <br><em style="color:var(--ink-soft); font-size:0.85rem;">— paraphrased from a Trustpilot review</em></p>
         </div>
         <div class="quote-card neg">
           <span class="quote-tag neg">Critical</span>
-          <p>"AI image generation is an area that still needs improvement." <br><em style="color:var(--ink-soft); font-size:0.85rem;">— Trustpilot reviewer</em></p>
+          <p>Felt AI image generation still needs improvement and required several regenerations to get a usable result. <br><em style="color:var(--ink-soft); font-size:0.85rem;">— paraphrased from a Trustpilot review</em></p>
         </div>
         <div class="quote-card neg">
           <span class="quote-tag neg">Critical</span>
-          <p>"As someone creating medical content, the asset library was limited for anatomy and medical terminology — I had to source elements elsewhere." <br><em style="color:var(--ink-soft); font-size:0.85rem;">— Medical content creator</em></p>
+          <p>As a medical content creator, found the asset library limited for anatomy and medical terminology and had to source some elements elsewhere. <br><em style="color:var(--ink-soft); font-size:0.85rem;">— paraphrased from a Trustpilot review</em></p>
+        </div>
+      </div>
+      <p style="margin-top:20px; font-size:0.85rem; color:var(--ink-soft);">Quotes above are paraphrased summaries of publicly visible Trustpilot reviews for instadoodle.com, not verbatim excerpts. Ratings and themes reflect the review data available at the time of writing and can shift as new reviews are posted — <a href="https://www.trustpilot.com/review/instadoodle.com" target="_blank" rel="nofollow noopener">read the full, current set of reviews on Trustpilot</a>.</p>
+    </div>
+  </section>
+
+  <!-- IS IT LEGIT -->
+  <section class="section" id="legit">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Trust &amp; safety</span>
+        <h2>Is InstaDoodle Legit?</h2>
+        <p>A fair question for any new software purchase, especially one made through an affiliate link. Here's what actually backs this offer up, in plain terms.</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>What makes it a legitimate purchase</h3>
+          <p>InstaDoodle is sold through ClickBank, one of the largest and longest-running digital retailers in the United States, which has processed online transactions for over two decades. ClickBank — not this website — handles your payment, your receipt, and your order security. That's a meaningfully different setup from buying through a random, unknown checkout page with no retailer standing behind it.</p>
+          <p>The product also has an established, independently-run public review history on Trustpilot — 202 reviews at the time of writing, averaging 3.8 out of 5 — which is a real, ongoing paper trail of actual buyer experiences, not marketing copy the vendor wrote itself. You can read that page directly rather than taking this site's word for it.</p>
+        </div>
+        <div>
+          <h3>What to verify before you buy</h3>
+          <p>Even with a real retailer and a real review history, it's smart to do your own quick check: read a handful of the most recent Trustpilot reviews (not just the oldest or the most positive ones), confirm the current price and what's included on the actual checkout page rather than relying on any single review or third-party page, and keep your ClickBank order confirmation email in case you need to request a refund inside the 60-day window.</p>
+          <p>This website itself is an independent affiliate page, not InstaDoodle's official site — see the disclosure near the checkout section and in the footer for exactly what that means for you. Being an affiliate page doesn't make the underlying offer fake; it simply means this specific page earns a commission if you buy, which is why we've tried to be upfront about pricing, guarantees, and where the negative reviews cluster, rather than only showing the flattering parts of the picture.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- IS IT WORTH IT -->
-  <section class="section">
+  <!-- GUARANTEE -->
+  <section class="section" id="guarantee">
     <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">The verdict</span>
-        <h2>Is InstaDoodle right for you?</h2>
-      </div>
-      <div class="fit-grid">
-        <div class="fit-card">
-          <h3>Worth investigating if you...</h3>
-          <ul>
-            <li>Want whiteboard-style videos</li>
-            <li>Don't have advanced animation skills</li>
-            <li>Want to create videos yourself, on your own schedule</li>
-            <li>Need to produce multiple videos regularly</li>
-            <li>Like AI-assisted starting points</li>
-            <li>Don't want to install desktop animation software</li>
-          </ul>
+      <div class="guarantee-box">
+        <div class="guarantee-seal">60<span>DAY</span></div>
+        <div>
+          <span class="kicker">Risk-free</span>
+          <h2>60-day money-back guarantee</h2>
+          <p>InstaDoodle is covered by a 60-day money-back guarantee, so you can try it and decide with your own videos rather than taking a marketing page's word for it. If it isn't the right fit, request a refund within 60 days through InstaDoodle support or ClickBank's order support — ClickBank processes the transaction and handles refund requests for purchases made through this page, since it's the retailer of record. Keep your order confirmation email as your reference, and check the current refund terms on the checkout page before you buy, since specific terms can be updated by the vendor at any time.</p>
+          <a class="btn btn-primary" href="https://cutt.ly/QyneOJ3G" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Try InstaDoodle Risk-Free</a>
         </div>
-        <div class="fit-card">
-          <h3>Think twice if you...</h3>
-          <ul>
-            <li>Need extremely sophisticated or cinematic animation</li>
-            <li>Require highly specialized visuals (e.g. medical, technical)</li>
-            <li>Don't want to review AI-generated content before publishing</li>
-            <li>Dislike optional add-ons or upsells at checkout</li>
-            <li>Regularly produce very long-form video projects</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TIPS -->
-  <section class="section" style="background:#fff; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink);">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Getting more out of it</span>
-        <h2>Tips for better results</h2>
-      </div>
-      <div class="tip-list">
-        <div class="tip-item"><b>Write a strong script first</b>Know your problem, audience, message, and desired action before touching a scene.</div>
-        <div class="tip-item"><b>Keep scenes simple</b>One major idea per scene is easier for viewers to follow than a crowded frame.</div>
-        <div class="tip-item"><b>Use visual variety</b>Mix characters, icons, text, arrows, and charts rather than leaning on one style.</div>
-        <div class="tip-item"><b>Always review AI output</b>Treat the AI as an assistant, not a substitute for quality control — swap out anything that looks off.</div>
       </div>
     </div>
   </section>
@@ -851,7 +928,7 @@
 
       <details class="faq-item" open>
         <summary class="faq-q">How do I create a whiteboard animation with AI?<span class="plus">+</span></summary>
-        <div class="faq-a"><p>Type a script or idea into InstaDoodle, and the DoodleAI™ engine generates matching doodle scenes automatically. From there you customize characters, timing, and voiceover in the drag-and-drop editor, then render — no drawing or animation experience needed.</p></div>
+        <div class="faq-a"><p>Type a script or idea into InstaDoodle, and the DoodleAI™ engine generates matching doodle scenes automatically based on what you wrote. From there you customize characters, timing, backgrounds, and voiceover in the drag-and-drop editor, review what the AI produced and swap out anything that doesn't fit, then render the finished file in the cloud — no drawing skill or prior animation experience needed at any step.</p></div>
       </details>
       <details class="faq-item">
         <summary class="faq-q">Do I need to install anything?<span class="plus">+</span></summary>
@@ -875,11 +952,11 @@
       </details>
       <details class="faq-item">
         <summary class="faq-q">What if I get stuck — how do I reach support?<span class="plus">+</span></summary>
-        <div class="faq-a"><p>You can open a support ticket directly with InstaDoodle's team, who handle onboarding and troubleshooting questions.</p></div>
+        <div class="faq-a"><p>You can open a support ticket directly with InstaDoodle's team, who handle onboarding questions, editor troubleshooting, and billing questions tied to your purchase — reviewers generally describe response times of a day or two rather than an automated, unanswered inbox.</p></div>
       </details>
       <details class="faq-item">
         <summary class="faq-q">What if I'm not happy after buying?<span class="plus">+</span></summary>
-        <div class="faq-a"><p>You're covered by a 60-day money-back guarantee — if it's not the right fit, you can request a refund within that window.</p></div>
+        <div class="faq-a"><p>You're covered by a 60-day money-back guarantee — if it's not the right fit after actually trying it with your own script and content, you can request a refund within that window through InstaDoodle support or ClickBank's order support, whichever the checkout confirmation directs you to.</p></div>
       </details>
       <details class="faq-item">
         <summary class="faq-q">How do I receive my free bonuses?<span class="plus">+</span></summary>
@@ -888,14 +965,43 @@
     </div>
   </section>
 
+  <!-- HOW TO GET -->
+  <section class="section" id="order" style="background:#fff; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Ready when you are</span>
+        <h2>How to get InstaDoodle</h2>
+        <p>Click any Buy Now button on this page to go straight to InstaDoodle's secure ClickBank checkout. Payment is processed by ClickBank, a long-established digital retailer, and you get access to the cloud-based software immediately after purchase — there's nothing to wait for and nothing to install locally. Extra add-ons may be offered at checkout, and they are entirely optional; the base plans above already include everything described on this page.</p>
+      </div>
+      <div class="two-col">
+        <div class="disclosure-card">
+          <h3>What's included</h3>
+          <ul>
+            <li>Access to the InstaDoodle cloud-based software</li>
+            <li>1,000+ doodle elements and 14 project templates</li>
+            <li>DoodleAI™ engine and 150 AI credits</li>
+            <li>Free updates and support</li>
+            <li>60-day money-back guarantee</li>
+            <li>Please verify current bonuses on the checkout page</li>
+          </ul>
+        </div>
+        <div class="disclosure-card">
+          <h3>Affiliate disclosure</h3>
+          <p>This website contains affiliate links. A commission may be earned if a purchase is made through these links, at no additional cost to you. This is an independent website and is not owned by, or officially connected to, InstaDoodle.</p>
+          <p style="margin-bottom:0;">Individual results vary and depend on how you use the software. The publisher is not responsible for changes the vendor makes after publication.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FINAL CTA -->
   <section class="section">
     <div class="wrap">
       <div class="final-cta">
         <h2>Start creating with InstaDoodle today</h2>
-        <p>Join thousands of marketers, teachers, and creators who've already ditched freelancers and stock footage. Backed by a 60-day money-back guarantee — nothing to lose.</p>
+        <p>Turn your next script into a whiteboard video instead of another static slide deck or another week on a freelancer's calendar. Backed by a 60-day money-back guarantee, so trying it costs you nothing but the time it takes to write your first script.</p>
         <div class="cta-row" style="justify-content:center;">
-          <a class="btn btn-primary" href="https://hop.clickbank.net/?vendor=instadoodl&amp;affiliate=anandjswr" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now — Get Instant Access</a>
+          <a class="btn btn-primary" href="https://cutt.ly/QyneOJ3G" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now — Get Instant Access</a>
         </div>
         <div class="trust-badges" style="justify-content:center; margin-top:16px; color:#d7d7d2;">
           <span>🔒 Secure Checkout</span>
@@ -909,17 +1015,16 @@
 
 <footer>
   <div class="wrap">
-    <p style="margin:0;">We wrote this review after digging into InstaDoodle's own product pages and 202 real Trustpilot reviews — not just marketing copy. Software changes fast though, so features, pricing, and what's bundled with your purchase can shift. Before you buy, it's always worth a quick check on InstaDoodle's official checkout page to confirm the current offer.</p>
-    <p style="margin:0;">💛 <strong>A quick note on how we're funded:</strong> This page includes an affiliate link. If InstaDoodle turns out to be the right fit and you purchase through it, we may earn a small commission — at absolutely no extra cost to you. It's what lets us keep testing tools and writing honest, in-depth reviews like this one.</p>
-    <p style="margin:0;">Trustpilot ratings and the star breakdown above reflect data at the time of writing and may have moved since — the live Trustpilot page will always have the latest numbers.</p>
-    <p style="margin:0;"><strong>This is an independent affiliate website and is not owned by, or officially connected to, InstaDoodle.</strong> Looking for the official site or your account login? Visit <a href="https://instadoodle.com/" rel="nofollow noopener" target="_blank">instadoodle.com</a>.</p>
+    <p style="margin:0;">The information on this website is for general informational purposes only. Pricing, features, bonuses and ratings reflect information available at the time of writing and may change. Please verify current terms on the checkout page before purchasing.</p>
+    <p style="margin:0;">InstaDoodle is sold through ClickBank, the authorised retailer. ClickBank's role as retailer does not constitute an endorsement of the product or any claim made in its promotion. Individual results vary.</p>
+    <p style="margin:0;"><strong>Affiliate disclosure:</strong> This website contains affiliate links. A commission may be earned on purchases at no additional cost to you. This is an independent website, not owned by or officially connected to InstaDoodle.</p>
     <p style="margin:0;">© 2026 InstaDoodle USA. All product names and trademarks belong to their respective owners.</p>
   </div>
 </footer>
 
 <div class="sticky-buy-bar">
   <div class="info"><b>InstaDoodle</b>60-Day Guarantee</div>
-  <a class="btn btn-primary" href="https://hop.clickbank.net/?vendor=instadoodl&amp;affiliate=anandjswr" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now</a>
+  <a class="btn btn-primary" href="https://cutt.ly/QyneOJ3G" target="_blank" rel="nofollow sponsored noopener"><span class="btn-icon">⚡</span> Buy Now</a>
 </div>
 
 <script>
